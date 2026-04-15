@@ -1,0 +1,73 @@
+# =========================
+# Flutter / Dart / Pub
+# =========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+doc/api/
+
+# =========================
+# Android
+# =========================
+android/.gradle/
+android/app/build/
+android/local.properties
+*.keystore
+
+# Gradle cache
+.gradle/
+**/.gradle/
+
+# =========================
+# iOS
+# =========================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/.last_build_id
+ios/Runner.xcworkspace/xcuserdata/
+
+# =========================
+# macOS
+# =========================
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# =========================
+# Windows
+# =========================
+windows/flutter/ephemeral/
+
+# =========================
+# Linux
+# =========================
+linux/flutter/ephemeral/
+
+# =========================
+# IDEs
+# =========================
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# =========================
+# Misc
+# =========================
+.DS_Store
+*.log
+*.tmp
+.history
+.svn/
+
+# =========================
+# Obfuscation / symbols
+# =========================
+app.*.map.json
+app.*.symbols
